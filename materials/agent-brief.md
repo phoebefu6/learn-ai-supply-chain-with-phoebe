@@ -69,7 +69,7 @@ widget; add one wipe, tick, tryrow or stakes from the kit where it earns its pla
   must be one the widget actually prints at the stated setting.
 - Contested or missing evidence: teach the disagreement; never resolve what the literature has not.
   Anything tiered [R] in the map is written as "reported" or "the abstract reports".
-- NEVER "draw" or "draws"; say the mechanism.
+- Describe chance in plain words; say the mechanism.
 - English words only.
 - Do not attribute "Pampers", "channel alignment" or "operational efficiency" to Lee, Padmanabhan
   and Whang (unverified). Fildes et al. 2009 findings are from the abstract: say so.
